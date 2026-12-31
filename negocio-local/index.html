@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuente Clara | Demo de sitio para negocio local</title>
+  <meta name="description" content="Sitio de demostración para un reparto de agua: productos, zona de entrega, horario y pedido por WhatsApp.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#bfe6ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera ancho">
+    <a class="marca" href="#inicio">Fuente Clara</a>
+    <nav>
+      <a href="#productos" data-t="nav1">Productos</a>
+      <a href="#zona" data-t="nav2">Zona de entrega</a>
+      <a href="#horario" data-t="nav3">Horario</a>
+    </nav>
+    <select id="idioma" aria-label="Idioma">
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <div class="ancho portada-rejilla">
+        <div>
+          <h1 data-t="h1">Agua fresca en tu puerta, hoy mismo</h1>
+          <p class="entrada" data-t="intro">Elige los bidones, dinos tu barrio y confirma por WhatsApp. Pagas al recibir.</p>
+          <div class="acciones">
+            <a class="boton" href="#productos" data-t="cta">Armar mi pedido</a>
+            <p id="abierto" class="abierto"></p>
+          </div>
+        </div>
+        <svg class="bidon" viewBox="0 0 300 430" aria-hidden="true">
+          <defs><clipPath id="forma"><path d="M118 62h64v26c0 20 72 26 72 74v216c0 24-14 38-38 38H84c-24 0-38-14-38-38V162c0-48 72-54 72-74z"/></clipPath></defs>
+          <g clip-path="url(#forma)">
+            <rect width="300" height="430" fill="#e4f6f7"/>
+            <g class="agua"><path d="M-300 150q37.500 -22 75 0t75 0 75 0 75 0 75 0 75 0 75 0 75 0V430H-300z" fill="#2ba3b4"/></g>
+            <path d="M46 232h208M46 292h208" stroke="#0b3f4b" stroke-opacity=".28" stroke-width="7"/>
+            <path d="M78 176v196" stroke="#fff" stroke-opacity=".65" stroke-width="13" stroke-linecap="round"/>
+          </g>
+          <path d="M118 62h64v26c0 20 72 26 72 74v216c0 24-14 38-38 38H84c-24 0-38-14-38-38V162c0-48 72-54 72-74z" fill="none" stroke="#0b3f4b" stroke-width="7"/>
+          <rect x="106" y="22" width="88" height="44" rx="9" fill="#ff6a3d" stroke="#0b3f4b" stroke-width="7"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="productos" class="ancho seccion">
+      <h2 data-t="prod_h">Arma tu pedido</h2>
+      <p data-t="prod_p">El precio incluye la entrega en los barrios de la zona.</p>
+      <ul id="lista" class="lista"></ul>
+    </section>
+
+    <section id="zona" class="zona">
+      <div class="ancho seccion dos">
+        <div>
+          <h2 data-t="zona_h">¿Llegamos a tu barrio?</h2>
+          <p data-t="zona_p">Elige tu barrio y te decimos cuánto tardamos.</p>
+          <div id="barrios" class="barrios" role="radiogroup"></div>
+        </div>
+        <p id="tiempo" class="tiempo" role="status"></p>
+      </div>
+    </section>
+
+    <section id="horario" class="ancho seccion dos">
+      <div>
+        <h2 data-t="hor_h">Horario de reparto</h2>
+        <table>
+          <tr><th scope="row" data-t="d1">Lunes a viernes</th><td>8:00 – 19:00</td></tr>
+          <tr><th scope="row" data-t="d2">Sábado</th><td>8:00 – 14:00</td></tr>
+          <tr><th scope="row" data-t="d3">Domingo</th><td data-t="cerrado">Cerrado</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2 data-t="dudas_h">Antes de pedir</h2>
+        <details><summary data-t="q1">¿Necesito entregar un bidón vacío?</summary><p data-t="a1">Si es tu primer pedido, no. Después cambiamos el vacío por uno lleno.</p></details>
+        <details><summary data-t="q2">¿Cómo puedo pagar?</summary><p data-t="a2">En efectivo, con tarjeta o por transferencia, al recibir el pedido.</p></details>
+        <details><summary data-t="q3">¿Puedo programar entregas?</summary><p data-t="a3">Sí. Escríbenos el día y la hora que prefieres y lo dejamos fijo cada semana.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="ancho"><p data-t="demo">Sitio de demostración de Cristian Gallardo. El negocio, los precios y los barrios son ficticios.</p></div></footer>
+
+  <div class="barra">
+    <p id="resumen"></p>
+    <button id="pedir" class="boton whatsapp" type="button"></button>
+  </div>
+
+  <dialog id="aviso" aria-labelledby="aviso-t">
+    <h2 id="aviso-t" data-t="dlg_h">Así llegaría el mensaje</h2>
+    <p data-t="dlg_p">En un sitio real, este botón abre WhatsApp con el pedido ya escrito. Como es una demo, no se envía nada.</p>
+    <pre id="mensaje"></pre>
+    <form method="dialog"><button class="boton" data-t="dlg_b">Volver al sitio</button></form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
