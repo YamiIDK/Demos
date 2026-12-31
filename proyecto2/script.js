@@ -36,4 +36,14 @@ document.addEventListener('DOMContentLoaded', function () {
     // Opcional: Cambio automático de diapositivas
     setInterval(nextSlide, 7000); // Cambia cada 7 segundos
 
+    // Formulario de muestra: no envía datos a ningún sitio
+    const form = document.querySelector('.contact__form');
+    const status = document.querySelector('.contact__status');
+
+    form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        form.reset();
+        status.textContent = 'Formulario de demostración: el mensaje no se ha enviado a nadie.';
+    });
+
 });

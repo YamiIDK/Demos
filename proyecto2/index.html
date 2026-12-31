@@ -25,8 +25,20 @@
                 <p class="hero__subtitle">Soluciones de Call Center a la medida para potenciar tu negocio y mejorar la experiencia de tus clientes.</p>
                 <a href="#contacto" class="hero__cta">Solicita una cotización</a>
             </div>
-            <div class="hero__image-placeholder">
-                <p>Tu imagen principal aquí</p>
+            <div class="hero__panel" role="img" aria-label="Panel de un agente durante una llamada con un cliente">
+                <div class="call">
+                    <span class="avatar">LP</span>
+                    <div>
+                        <p class="call__name">Laura Pérez</p>
+                        <p class="call__status">En llamada, 02:14</p>
+                    </div>
+                </div>
+                <div class="call__wave"><i style="height:22%"></i><i style="height:45%"></i><i style="height:70%"></i><i style="height:38%"></i><i style="height:88%"></i><i style="height:60%"></i><i style="height:30%"></i><i style="height:75%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:48%"></i><i style="height:92%"></i><i style="height:64%"></i><i style="height:28%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:40%"></i><i style="height:66%"></i><i style="height:34%"></i><i style="height:58%"></i><i style="height:24%"></i><i style="height:42%"></i></div>
+                <ul class="call__queue">
+                    <li><span>Pedido retrasado</span><b>Resuelto</b></li>
+                    <li><span>Cambio de plan</span><b>En curso</b></li>
+                    <li><span>Consulta de factura</span><b class="is-waiting">En espera</b></li>
+                </ul>
             </div>
         </section>
     </header>
@@ -37,17 +49,17 @@
                 <h2 class="section__title">Nuestros Servicios</h2>
                 <div class="services__grid">
                     <div class="service-card">
-                        <div class="service-card__icon-placeholder"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/><path d="M19 20c0 1.5-2 2-5 2"/></svg></div>
                         <h3 class="service-card__title">Atención al Cliente</h3>
                         <p class="service-card__text">Ofrecemos soporte 24/7 para resolver las dudas y problemas de tus clientes de manera eficiente y cordial.</p>
                     </div>
                     <div class="service-card">
-                        <div class="service-card__icon-placeholder"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></svg></div>
                         <h3 class="service-card__title">Ventas y Telemarketing</h3>
                         <p class="service-card__text">Impulsamos tus ventas a través de campañas de telemarketing efectivas y personalizadas.</p>
                     </div>
                     <div class="service-card">
-                        <div class="service-card__icon-placeholder"></div>
+                        <div class="service-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4.5 4.5 0 0 0-6 5.6L3 17.6 6.4 21l5.5-5.5a4.5 4.5 0 0 0 5.6-6L14.6 12.400 11.600 9.400z"/></svg></div>
                         <h3 class="service-card__title">Soporte Técnico</h3>
                         <p class="service-card__text">Nuestro equipo especializado brinda asistencia técnica de primer nivel para tus usuarios.</p>
                     </div>
@@ -56,8 +68,10 @@
         </section>
 
         <section id="nosotros" class="about-us container">
-            <div class="about-us__image-placeholder">
-                <p>Imagen sobre nosotros</p>
+            <div class="about-us__steps">
+                <p><b>1</b>Tu cliente llama o escribe</p>
+                <p><b>2</b>Un agente atiende con el guion de tu empresa</p>
+                <p><b>3</b>Recibes un informe de cada caso</p>
             </div>
             <div class="about-us__text">
                 <h2 class="section__title">¿Quiénes Somos?</h2>
@@ -72,23 +86,23 @@
                 <div class="testimonial-slider">
                     <div class="testimonial-slider__container">
                         <div class="testimonial-slide active">
-                            <div class="testimonial__image-placeholder"></div>
+                            <div class="avatar avatar--large" aria-hidden="true">AG</div>
                             <p class="testimonial__text">"Desde que trabajamos con Call ME, nuestra satisfacción del cliente ha aumentado en un 40%. ¡Son increíbles!"</p>
                             <h4 class="testimonial__author">- Ana García, CEO de TechCorp</h4>
                         </div>
                         <div class="testimonial-slide">
-                            <div class="testimonial__image-placeholder"></div>
+                            <div class="avatar avatar--large" aria-hidden="true">CR</div>
                             <p class="testimonial__text">"El equipo de ventas de Call ME duplicó nuestros leads en solo tres meses. Totalmente recomendados."</p>
                             <h4 class="testimonial__author">- Carlos Rodríguez, Director de Marketing en Innovate S.A.</h4>
                         </div>
                         <div class="testimonial-slide">
-                            <div class="testimonial__image-placeholder"></div>
+                            <div class="avatar avatar--large" aria-hidden="true">SM</div>
                             <p class="testimonial__text">"La profesionalidad y eficiencia de su soporte técnico nos ha ahorrado tiempo y recursos valiosos."</p>
                             <h4 class="testimonial__author">- Sofía Martínez, Gerente de Operaciones en MarketPlus</h4>
                         </div>
                     </div>
-                    <button class="slider__button slider__button--prev">&lt;</button>
-                    <button class="slider__button slider__button--next">&gt;</button>
+                    <button class="slider__button slider__button--prev" aria-label="Testimonio anterior">&lt;</button>
+                    <button class="slider__button slider__button--next" aria-label="Testimonio siguiente">&gt;</button>
                 </div>
             </div>
         </section>
@@ -100,11 +114,12 @@
                     <p>Completa el formulario y uno de nuestros especialistas se pondrá en contacto contigo a la brevedad.</p>
                 </div>
                 <form class="contact__form">
-                    <input type="text" placeholder="Tu nombre" class="contact__input" required>
-                    <input type="email" placeholder="Correo electrónico" class="contact__input" required>
-                    <input type="text" placeholder="Nombre de tu empresa" class="contact__input">
-                    <textarea placeholder="¿Cómo podemos ayudarte?" class="contact__input contact__input--textarea" required></textarea>
+                    <input type="text" placeholder="Tu nombre" aria-label="Tu nombre" class="contact__input" required>
+                    <input type="email" placeholder="Correo electrónico" aria-label="Correo electrónico" class="contact__input" required>
+                    <input type="text" placeholder="Nombre de tu empresa" aria-label="Nombre de tu empresa" class="contact__input">
+                    <textarea placeholder="¿Cómo podemos ayudarte?" aria-label="¿Cómo podemos ayudarte?" class="contact__input contact__input--textarea" required></textarea>
                     <button type="submit" class="contact__button">Enviar Mensaje</button>
+                    <p class="contact__status" role="status"></p>
                 </form>
             </div>
         </section>
@@ -113,9 +128,10 @@
     <footer class="footer">
         <div class="container footer__container">
             <p class="footer__text">© 2025 Call ME. Todos los derechos reservados.</p>
-            </div>
+            <p class="footer__text">Sitio de demostración: la empresa, los datos y los testimonios son ficticios.</p>
+        </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

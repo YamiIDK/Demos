@@ -3,7 +3,7 @@
     --light-blue: #17A2B8;
     --white: #FFFFFF;
     --light-gray: #F0F2F5;
-    --text-color: #8892B0;
+    --text-color: #55607A;
     --border-radius: 15px;
     --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -118,18 +118,42 @@ body {
     transform: translateY(-5px);
 }
 
-/* NOTA: Estilo para el contenedor de la imagen principal */
-.hero__image-placeholder {
+/* Panel de llamada */
+.hero__panel {
     flex-basis: 45%;
-    height: 350px;
     background-color: #1E2D4B;
     border-radius: var(--border-radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.5rem;
+    padding: 2rem;
 }
 
+.avatar {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--light-blue);
+    color: var(--dark-blue);
+    font-weight: 700;
+}
+
+.avatar--large {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem;
+    font-size: 1.6rem;
+}
+
+.call { display: flex; align-items: center; gap: 1rem; }
+.call__name { font-size: 1.25rem; font-weight: 600; }
+.call__status { color: #8FE3F0; }
+.call__wave { display: flex; align-items: center; gap: 4px; height: 80px; margin: 1.5rem 0; }
+.call__wave i { flex: 1; background-color: var(--light-blue); border-radius: 4px; }
+.call__queue { list-style: none; }
+.call__queue li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.75rem 0; border-top: 1px solid #34466B; }
+.call__queue b { color: #8FE3F0; }
+.call__queue .is-waiting { color: #FFD479; }
 
 /* --- Secciones Generales --- */
 .section__title {
@@ -165,12 +189,22 @@ body {
     box-shadow: 0 15px 30px rgba(0,0,0,0.1);
 }
 
-.service-card__icon-placeholder {
+.service-card__icon {
     width: 80px;
     height: 80px;
     margin: 0 auto 1.5rem;
+    padding: 20px;
     background-color: var(--light-blue);
     border-radius: 50%;
+}
+
+.service-card__icon svg {
+    display: block;
+    fill: none;
+    stroke: var(--dark-blue);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .service-card__title {
@@ -187,15 +221,24 @@ body {
     gap: 4rem;
 }
 
-.about-us__image-placeholder {
+.about-us__steps {
     flex-basis: 45%;
-    height: 400px;
-    background-color: #e0e0e0;
-    border-radius: var(--border-radius);
+    display: grid;
+    gap: 1rem;
+}
+
+.about-us__steps p {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    background-color: var(--light-gray);
+    border-radius: var(--border-radius);
+    color: var(--dark-blue);
+    font-size: 1.1rem;
 }
+
+.about-us__steps b { font-size: 1.8rem; color: #0E7485; }
 
 .about-us__text {
     flex-basis: 55%;
@@ -244,15 +287,6 @@ body {
 
 .testimonial-slide.active {
     display: block;
-}
-
-.testimonial__image-placeholder {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    margin: 0 auto 1.5rem;
-    background-color: var(--light-blue);
-    border: 3px solid var(--white);
 }
 
 .testimonial__text {
@@ -361,7 +395,25 @@ body {
 /* --- Footer --- */
 .footer {
     background-color: var(--dark-blue);
-    color: var(--text-color);
+    color: #B4BDD3;
     padding: 2rem 0;
     text-align: center;
+}
+
+/* --- Móvil --- */
+@media (max-width: 800px) {
+    .nav, .hero__main, .about-us, .contact__container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav { gap: 1rem; }
+    .nav__links { flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+    .hero__main { padding-top: 2rem; }
+    .hero__title { font-size: 2.2rem; }
+    .hero__panel { padding: 1.25rem; }
+    .section__title { font-size: 2rem; margin-bottom: 1.5rem; }
+    .about-us, .contact__container { gap: 2rem; }
+    .services__grid { grid-template-columns: 1fr; }
+    .testimonial-slide { padding: 2rem 3.5rem; }
 }
